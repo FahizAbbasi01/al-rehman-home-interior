@@ -9,7 +9,8 @@ A one-page digital visiting card for **Al-Rehman Home Interior**, Bhara Kahu, Is
 - Quick buttons: Call, WhatsApp, Directions, Copy link
 - Phone numbers, shop address, TikTok and Facebook
 - Services: Carpets & Rugs, Curtains & Blinds, Sofa Cum Bed & Mattress, Arabic Majlis & Sofa Majlis, PVC Sheets & Floor Sheets
-- Swipeable photo gallery (Arabic Majlis, Curtains, Blinds, Rugs, Sofa Cum Bed, Carpets) with full-screen view
+- 3D swipe gallery (Arabic Majlis, Curtains, Blinds, Rugs, Sofa Cum Bed, Mattresses, Carpets) with full-screen view
+- Turning 3D logo, raised 3D buttons and a card that tilts with the phone
 - "Get a free quote" form that sends a ready-made WhatsApp message
 - WhatsApp QR code and share buttons
 
