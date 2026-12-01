@@ -1,6 +1,6 @@
-# Al-Rehman Carpet & Curtain — Digital Visiting Card
+# Al-Rehman Home Interior — Digital Visiting Card
 
-A one-page digital visiting card for **Al-Rehman Carpet & Curtain (Home Interior)**, Bhara Kahu, Islamabad.
+A one-page digital visiting card for **Al-Rehman Home Interior**, Bhara Kahu, Islamabad.
 
 **Live card:** https://fahizabbasi01.github.io/al-rehman-home-interior/ (once GitHub Pages is turned on)
 
@@ -14,7 +14,7 @@ A one-page digital visiting card for **Al-Rehman Carpet & Curtain (Home Interior
 - WhatsApp QR code and share buttons
 
 ## Contact
-- 0310-5116736 · 0313-5294513
+- Call & WhatsApp: 0313-5294513
 - Shop #5, Al-Rehman Plaza, Main Murree Road, opp. D-Watson Cash & Carry, Bhara Kahu, Islamabad
 
 ## Hosting with GitHub Pages
