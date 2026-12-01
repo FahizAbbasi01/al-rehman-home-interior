@@ -24,4 +24,4 @@ A one-page digital visiting card for **Al-Rehman Home Interior**, Bhara Kahu, Is
 
 Everything (styles, logo, photos) is inside `index.html`, so no build step is needed.
 
-Gallery photos are Al-Rehman Home Interior's own work.
+Gallery photos supplied by Al-Rehman Home Interior.
