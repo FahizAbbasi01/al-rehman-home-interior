@@ -2,7 +2,7 @@
 
 A one-page digital visiting card for **Al-Rehman Home Interior**, Bhara Kahu, Islamabad.
 
-**Live card:** https://fahizabbasi01.github.io/al-rehman-home-interior/ (once GitHub Pages is turned on)
+**Live card:** https://al-rehman-home-interior.vercel.app/
 
 ## What's on the card
 - Gold 3D emblem and quick buttons: Call, WhatsApp, Directions, Copy link
