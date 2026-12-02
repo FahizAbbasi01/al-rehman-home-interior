@@ -7,7 +7,7 @@ A one-page digital visiting card for **Al-Rehman Home Interior**, Bhara Kahu, Is
 ## What's on the card
 - Gold 3D emblem and quick buttons: Call, WhatsApp, Directions, Copy link
 - Sticky menu with four parts: Products, Get a quote, Book visit, Contact
-- **Products:** eight product cards (Arabic Majlis, Curtains, Blinds, Carpets, Rugs, Sofa Cum Bed, Mattress, PVC Floor Sheets). Each opens its own photo collection with filters, a full-screen photo viewer and an "Ask on WhatsApp" button.
+- **Products:** nine product cards (Arabic Majlis, Curtains, Blinds, Carpets, Rugs, Mats, Sofa Cum Bed, Mattress, PVC Floor Sheets). Each opens its own photo collection with filters, a full-screen photo viewer and an "Ask on WhatsApp" button.
 - **Get a quote:** size calculator that sends the customer's measurements on WhatsApp
 - **Book visit:** home-visit booking sent on WhatsApp
 - **Contact:** phone, WhatsApp, shop address, TikTok, Facebook, WhatsApp QR code and share buttons
